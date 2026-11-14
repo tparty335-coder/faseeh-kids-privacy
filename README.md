@@ -17,4 +17,4 @@ This repository hosts the Privacy Policy page for the **Faseeh Kids** (فصيح 
 
 ## Contact
 
-📧 lingobee.app@gmail.com
+📧 lingobanana0@gmail.com
